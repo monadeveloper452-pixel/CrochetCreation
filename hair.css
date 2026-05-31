@@ -1,0 +1,272 @@
+@charset "UTF-8";
+@CHARSET "ISO-8859-1";
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FEF2F2;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    background:white;
+    padding:18px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.navbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+    color:#B6666F;
+}
+
+.logo i{
+    color:#F53163;
+    margin-right:8px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#444;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#F53163;
+}
+
+.hamburger{
+    display:none;
+}
+
+/* Hero */
+
+.hero{
+    min-height:95vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    position:relative;
+    overflow:hidden;
+    background:#FEEEEE;
+}
+
+.hero-img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    top:0;
+    left:0;
+    z-index:1;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:800px;
+    background:rgba(255,255,255,0.65);
+    top:0;
+    left:0;
+    z-index:2;
+}
+
+.hero-content{
+    position:relative;
+    z-index:3;
+}
+
+.hero-title{
+    font-size:4rem;
+    color:#B6666F;
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+}
+
+.hero-text{
+    max-width:700px;
+    margin:auto;
+    font-size:1.2rem;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.cta-button{
+    display:inline-block;
+    padding:15px 35px;
+    background:#F53163;
+    color:white;
+    border-radius:40px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.cta-button:hover{
+    transform:translateY(-3px);
+}
+
+/* Products */
+
+.products-section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    color:#B6666F;
+    margin-bottom:50px;
+    font-family:'Playfair Display',serif;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.product-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.product-image{
+    height:300px;
+    overflow:hidden;
+}
+
+.product-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.1);
+}
+
+.product-info{
+    padding:25px;
+    text-align:center;
+}
+
+.product-info h3{
+    margin-bottom:10px;
+    font-size:1.4rem;
+}
+
+.price{
+    display:block;
+    margin-bottom:20px;
+    color:#F53163;
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.product-btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#F53163;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.product-btn:hover{
+    background:#B6666F;
+}
+
+/* Footer */
+
+.footer{
+    background:#B6666F;
+    color:white;
+    padding:60px 0 20px;
+}
+
+.footer-content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.footer-section h3,
+.footer-section h4{
+    margin-bottom:15px;
+}
+
+.footer-section ul{
+    list-style:none;
+}
+
+.footer-section ul li{
+    margin-bottom:10px;
+}
+
+.footer-section a{
+    text-decoration:none;
+    color:white;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    border-top:1px solid rgba(255,255,255,0.3);
+    padding-top:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:2.5rem;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .hamburger{
+        display:block;
+    }
+}@CHARSET "ISO-8859-1";
